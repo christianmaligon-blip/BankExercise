@@ -64,6 +64,6 @@ public class BankAccount {
 	}
 	
 	public void getTransactionHistory() {
-		System.out.println(transactionHistory);
+		System.out.println(transactionHistory.toString());
 	}
 }
