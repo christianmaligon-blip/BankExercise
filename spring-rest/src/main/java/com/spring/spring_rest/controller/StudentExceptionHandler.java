@@ -28,16 +28,16 @@ public class StudentExceptionHandler {
     return new ResponseEntity<>(err, HttpStatus.NOT_FOUND);
   }
   
-  @ExceptionHandler
-  public ResponseEntity<StudentErrorResponse> handleException(Exception ex) {
-    StudentErrorResponse err = new StudentErrorResponse();
-    
-    err.setStatus(HttpStatus.BAD_REQUEST.value());
-    err.setMessage("An unexpected error has occured");
-    err.setTimeStamp(System.currentTimeMillis());
-    
-    return new ResponseEntity<>(err, HttpStatus.BAD_REQUEST);
-  }
+//  @ExceptionHandler
+//  public ResponseEntity<StudentErrorResponse> handleException(Exception ex) {
+//    StudentErrorResponse err = new StudentErrorResponse();
+//    
+//    err.setStatus(HttpStatus.BAD_REQUEST.value());
+//    err.setMessage("An unexpected error has occured");
+//    err.setTimeStamp(System.currentTimeMillis());
+//    
+//    return new ResponseEntity<>(err, HttpStatus.BAD_REQUEST);
+//  }
   
   @ExceptionHandler
   public ResponseEntity<Map<String, String>> handleValidationExceptions(MethodArgumentNotValidException ex) {
